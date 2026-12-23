@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "mcp-jwt-mock-1",
+      "n": "sEmLED_jplfyjZ9625yOcce3Hc0ux7f__skOiim5KtN0IgSnibsdTiU5-5j9Vb1Nlh7qxA02DkBy1jRrcmN1BD0-WKPIS6S6SDbMRnADU4Gii6_8JItZbswWAKRRxhwrUFLErHWco4w3lqOL2zf837ziNGcT-cLVvt2Faqd4gyxRiQTLNJz4NWvnOGvxLC8nqy8XYGkIneaVuP0ZSy1Yh99s7B3Q9Fa0uQb9lNLqFXcHPHUto_2Dl8kDcr5T1Jsmi_GVK4d2Fm5Gj7TzxoajaCgzA-0xv6E2Fje4Zmamh1G3Asmgoe34Ajw6GwOD1n84dN4OuEiO8A1qvY0z-GVSZQ",
+      "e": "AQAB"
+    }
+  ]
+}
